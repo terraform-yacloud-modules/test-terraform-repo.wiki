@@ -7,7 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [examples/minimal](/terraform-yacloud-modules/test-terraform-repo/wiki/examples∕minimal) | v1.0.0 |
+
 
 ## How to Use
 
